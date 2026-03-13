@@ -1,0 +1,19 @@
+import random
+
+numero_secreto = random.randint(1, 10)
+tentativas = 3
+
+print("Tente adivinhar o número entre 1 e 10!")
+
+while tentativas > 0:
+    palpite = int(input("Seu palpite: "))
+
+    if palpite == numero_secreto:
+        print("🎉 Parabéns! Você acertou!")
+        break
+    else:
+        tentativas -= 1
+        if tentativas > 0:
+            print(f"❌ Errado! Você ainda tem {tentativas} tentativa(s).")
+        else:
+            print(f"💀 Acabaram as tentativas! O número era {numero_secreto}.")
